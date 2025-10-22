@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <article data-testid="test-profile-card" class="profile-card">
+    <!-- Avatar -->
+    <figure class="avatar-container">
+      <img
+        src="image/FB_IMG_1740940645449.jpg"
+        alt="Salvation"
+        data-testid="test-user-avatar"
+        id="avatar-img"
+      />
+    </figure>
+
+    <!-- Info Section -->
+    <div class="info">
+      <header>
+        <h2 data-testid="test-user-name" id="user-name">Salvation C. Maduka</h2>
+      </header>
+
+      <p data-testid="test-user-bio" id="user-bio">
+        A passionate software engineer and certified frontend developer focused on creating user-centered, scalable web solutions that solve real problems. With a strong background in IT support and project management, I combine technical expertise with strategic thinking. As a tech mentor, I’m dedicated to empowering aspiring developers and fostering growth in the tech ecosystem.
+      </p>
+
+      <span data-testid="test-user-time" id="user-time"></span>
+
+      <!-- Social Links -->
+<nav data-testid="test-user-social-links" class="social-links">
+  <ul>
+    <li>
+      <a
+        href="https://x.com/RichieSalvation"
+        data-testid="test-user-social-twitter"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fab fa-twitter"></i>
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://github.com/richsaly"
+        data-testid="test-user-social-github"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fab fa-github"></i>
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://salvationmaduka.vercel.app"
+        data-testid="test-user-social-github"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fa-solid fa-globe"></i>
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://facebook.com/richiesalvation"
+        data-testid="test-user-social-github"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+    </li>
+    
+    <li>
+      <a
+        href="https://www.linkedin.com/in/salvation-richie-maduka-21111b231/"
+        data-testid="test-user-social-linkedin"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </li>
+
+     <li>
+      <a
+        href="https://wa.me/2348142861009"
+        data-testid="test-user-social-linkedin"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fa-brands fa-square-whatsapp"></i>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+
+      <!-- Hobbies -->
+      <section class="Hobbies">
+        <h3>Hobbies</h3>
+        <ul data-testid="test-user-hobbies">
+          <li>Coding</li>
+          <li>Reading</li>
+          <li>Photography</li>
+        </ul>
+      </section>
+
+      <!-- Dislikes -->
+      <!-- <section>
+        <h3>Dislikes</h3>
+        <ul data-testid="test-user-dislikes">
+          <li>Spam</li>
+          <li>Delays</li>
+          <li>Cold coffee</li>
+        </ul>
+      </section> -->
+    </div>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
